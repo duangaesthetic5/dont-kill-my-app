@@ -276,7 +276,7 @@ _Settings -> Apps -> Your App -> Battery -> Battery optimization -> All apps -> 
 
   <figure>
     <img src="/assets/img/samsung/s10_obu_4.png">
-    <figcaption>4. Open Optimiza battery usage.</figcaption>
+    <figcaption>4. Open Optimize battery usage.</figcaption>
   </figure>
 
   <figure>
